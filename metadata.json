@@ -1,0 +1,6 @@
+{
+  "name": "Solene Botanical Juices",
+  "description": "Interactive 3D parallax showcase featuring cold-pressed juices in translucent crystal glasses with floating botanical fruits, ingredient inspection, and ambient sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
